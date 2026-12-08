@@ -4,11 +4,11 @@
 
   Replace:
     Axxon Services — Collection Status &amp; Recovery Benchmark Report        page title, e.g. "Fitnessmith — email card"
-    https://stevendietz.github.io/swrs-landings/axxon-collection-report/      absolute https URL the image should link to
-    https://stevendietz.github.io/swrs-landings/axxon-collection-report/axxon-report-cover.jpg    absolute https URL of the 1200x630 cover jpg
-    https://stevendietz.github.io/swrs-landings/axxon-collection-report/      absolute https URL of the PDF (or delete that link)
+    https://swrs-corporate.github.io/swrs-landings/axxon-collection-report/      absolute https URL the image should link to
+    https://swrs-corporate.github.io/swrs-landings/axxon-collection-report/axxon-report-cover.jpg    absolute https URL of the 1200x630 cover jpg
+    https://swrs-corporate.github.io/swrs-landings/axxon-collection-report/      absolute https URL of the PDF (or delete that link)
     Southwest Recovery Services — Collection Status, Peer Benchmark & Industry Research Report prepared for Axxon Services. Click to view.          real alt text — shown when images are blocked
-    Axxon Services — Collection Status & Recovery Benchmark Report (Southwest Recovery Services): https://stevendietz.github.io/swrs-landings/axxon-collection-report/        one-line plain-text fallback, ending in the URL
+    Axxon Services — Collection Status & Recovery Benchmark Report (Southwest Recovery Services): https://swrs-corporate.github.io/swrs-landings/axxon-collection-report/        one-line plain-text fallback, ending in the URL
 
   RULES:
     - Host over HTTPS. navigator.clipboard.write() needs a secure context.
@@ -55,14 +55,14 @@
 
   <div class="stage">
     <div id="card">
-      <a href="https://stevendietz.github.io/swrs-landings/axxon-collection-report/" target="_blank" rel="noopener" style="text-decoration:none;border:0;">
-        <img src="https://stevendietz.github.io/swrs-landings/axxon-collection-report/axxon-report-cover.jpg" alt="Southwest Recovery Services — Collection Status, Peer Benchmark & Industry Research Report prepared for Axxon Services. Click to view." width="600"
+      <a href="https://swrs-corporate.github.io/swrs-landings/axxon-collection-report/" target="_blank" rel="noopener" style="text-decoration:none;border:0;">
+        <img src="https://swrs-corporate.github.io/swrs-landings/axxon-collection-report/axxon-report-cover.jpg" alt="Southwest Recovery Services — Collection Status, Peer Benchmark & Industry Research Report prepared for Axxon Services. Click to view." width="600"
              style="display:block;width:100%;max-width:600px;height:auto;border:0;outline:none;text-decoration:none;border-radius:6px;"/>
       </a>
       <p style="margin:12px 0 0;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.5;color:#444;">
-        <a href="https://stevendietz.github.io/swrs-landings/axxon-collection-report/" style="color:#0746ED;font-weight:bold;">View the overview</a>
+        <a href="https://swrs-corporate.github.io/swrs-landings/axxon-collection-report/" style="color:#0746ED;font-weight:bold;">View the overview</a>
         &nbsp;&middot;&nbsp;
-        <a href="https://stevendietz.github.io/swrs-landings/axxon-collection-report/" style="color:#0746ED;">Download the PDF</a>
+        <a href="https://swrs-corporate.github.io/swrs-landings/axxon-collection-report/" style="color:#0746ED;">Download the PDF</a>
       </p>
     </div><!-- /card -->
   </div>
@@ -97,7 +97,7 @@
     try {
       await navigator.clipboard.write([new ClipboardItem({
         'text/html':  new Blob([card.innerHTML], {type:'text/html'}),
-        'text/plain': new Blob(['Axxon Services — Collection Status & Recovery Benchmark Report (Southwest Recovery Services): https://stevendietz.github.io/swrs-landings/axxon-collection-report/'],    {type:'text/plain'})
+        'text/plain': new Blob(['Axxon Services — Collection Status & Recovery Benchmark Report (Southwest Recovery Services): https://swrs-corporate.github.io/swrs-landings/axxon-collection-report/'],    {type:'text/plain'})
       })]);
       say('Copied — paste with Ctrl+V');
     } catch (e) {
