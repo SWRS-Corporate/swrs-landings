@@ -51,8 +51,8 @@
          src="https://video.swrecovery.com/ep-021.mp4"></video>
 
   <div class="next">
-    <div class="c"><h2>Sign your agreement, then send your first accounts</h2>
-      <p>Once your agreement is signed, email accounts to <a href="mailto:info@swrecovery.com">info@swrecovery.com</a> or upload them through the portal. A messy spreadsheet is fine — send it as-is.</p></div>
+    <div class="c"><h2>Send your first accounts</h2>
+      <p>Signed up already? Email accounts to <a href="mailto:info@swrecovery.com">info@swrecovery.com</a> or upload them through the portal. Not signed yet? <a href="mailto:info@swrecovery.com?subject=Please%20send%20me%20my%20agreement">Get your agreement</a> first. A messy spreadsheet is fine — send it as-is.</p></div>
     <div class="c"><h2>Set up your portal access</h2>
       <p>Real-time reporting, secure placements and document exchange in one place. <a href="https://swrsportal.com/">Log in or request access</a>.</p></div>
     <div class="c"><h2>Learn the portal in minutes</h2>
@@ -112,6 +112,7 @@
 .ec li{display:flex;gap:12px;align-items:center;background:rgba(255,255,255,.07);border:1px solid rgba(130,204,250,.25);border-radius:11px;padding:clamp(8px,1.6vw,13px) 14px;font-size:clamp(13px,2vw,17px);font-weight:600}
 .ec li b{flex:0 0 auto;width:28px;height:28px;border-radius:50%;background:#0446F1;display:grid;place-items:center;font-size:14px}
 .ec a.go{margin-top:clamp(10px,2vw,18px);display:inline-block;background:#0446F1;color:#fff;text-decoration:none;font-weight:800;font-size:clamp(14px,2.2vw,18px);padding:12px 26px;border-radius:9px}
+.ec .two{display:grid;grid-template-columns:1fr 1fr;gap:12px;width:min(640px,100%);margin-top:clamp(10px,2vw,18px)}.ec .opt{background:rgba(255,255,255,.07);border:1px solid rgba(130,204,250,.25);border-radius:12px;padding:clamp(10px,1.8vw,16px)}.ec .opt .k{font-weight:800;font-size:clamp(14px,2vw,17px);margin-bottom:8px}.ec .opt .s{margin-top:8px;font-size:clamp(11.5px,1.6vw,13.5px);color:#a8b3d6}.ec .opt .s a{color:#82CCFA}.ec a.go{margin-top:0}.ec a.ghost{background:transparent;border:1px solid #82CCFA;color:#82CCFA}@media(max-width:640px){.ec .two{grid-template-columns:1fr}}
 .ec .small{margin-top:10px;font-size:clamp(12px,1.8vw,14px);color:#a8b3d6}
 .ec .small a,.ec .small button{color:#82CCFA;background:none;border:0;border-bottom:1px solid rgba(130,204,250,.5);font:inherit;cursor:pointer;text-decoration:none;padding:0}
 </style>
@@ -121,9 +122,9 @@
   var w=document.createElement('div'); w.className='vw'; v.parentNode.insertBefore(w,v); w.appendChild(v);
   var ec=document.createElement('div'); ec.className='ec'; ec.setAttribute('role','dialog'); ec.setAttribute('aria-label','Next step');
   ec.innerHTML='<h3>What are you <span>afraid</span> of?</h3><p class="sub">You\'ve got nothing to lose but time and money.</p>'
-   +'<ol><li><b>1</b>Sign your agreement</li><li><b>2</b>Email your accounts to info@swrecovery.com</li></ol>'
-   +'<a class="go" href="mailto:info@swrecovery.com?subject=Please%20send%20me%20my%20agreement&body=Hi%20SWRS%2C%20please%20send%20me%20my%20agreement%20so%20I%20can%20sign%20and%20send%20my%20accounts.">Get my agreement</a>'
-   +'<div class="small">Already signed? <a href="mailto:info@swrecovery.com?subject=Placing%20accounts">Send your accounts</a> &middot; <button type="button" id="ecre">Watch again</button></div>';
+   +'<div class="two"><div class="opt"><div class="k">Already signed up?</div><a class="go" href="https://swrsportal.com/">Place my accounts</a><div class="s">or email them to <a href="mailto:info@swrecovery.com?subject=Placing%20accounts">info@swrecovery.com</a></div></div>'
+   +'<div class="opt alt"><div class="k">Haven\'t signed yet?</div><a class="go ghost" href="mailto:info@swrecovery.com?subject=Please%20send%20me%20my%20agreement&body=Hi%20SWRS%2C%20please%20send%20me%20my%20agreement%20so%20I%20can%20sign%20and%20place%20my%20accounts.">Get my agreement</a><div class="s">Sign first, then place your accounts.</div></div></div>'
+   +'<div class="small"><button type="button" id="ecre">Watch again</button></div>';
   w.appendChild(ec); var shown=false;
   function show(){ if(shown) return; shown=true; v.pause(); try{ if(document.fullscreenElement) document.exitFullscreen(); }catch(e){} v.removeAttribute('controls'); w.classList.add('done'); ec.classList.add('on'); }
   v.addEventListener('timeupdate',function(){ if(!shown && v.currentTime>=CUT-0.15) show(); });
