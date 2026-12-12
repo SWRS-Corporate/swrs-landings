@@ -49,8 +49,8 @@
   <video controls playsinline preload="metadata" poster="https://video.swrecovery.com/ep-029.jpg" src="https://video.swrecovery.com/ep-029.mp4"></video></video>
 
   <div class="next">
-    <div class="c"><h2>Send your first accounts</h2>
-      <p>Email them to <a href="mailto:info@swrecovery.com">info@swrecovery.com</a>, or upload them through the portal. A messy spreadsheet is fine — send it as-is.</p></div>
+    <div class="c"><h2>Sign your agreement, then send your first accounts</h2>
+      <p>Once your agreement is signed, email accounts to <a href="mailto:info@swrecovery.com">info@swrecovery.com</a> or upload them through the portal. A messy spreadsheet is fine — send it as-is.</p></div>
     <div class="c"><h2>Set up your portal access</h2>
       <p>Real-time reporting, secure placements and document exchange in one place. <a href="https://swrsportal.com/">Log in or request access</a>.</p></div>
     <div class="c"><h2>Learn the portal in minutes</h2>
@@ -92,6 +92,41 @@
       if (v.getAttribute('preload') === 'none') v.setAttribute('preload','metadata');
     });
   });
+})();
+</script>
+
+<!-- SWRS end card v1 (2026-12-12): stops the video before the old "just email info@" line and asks for the signed agreement first. CUT = seconds. -->
+<style>
+.vw{position:relative}
+.ec{position:absolute;inset:0;display:none;flex-direction:column;align-items:center;justify-content:safe center;text-align:center;padding:clamp(14px,3.2vw,34px);border-radius:14px;
+    background:radial-gradient(120% 120% at 50% 0%,#0b2a8a 0%,#070731 70%);border:1px solid #1e1e63;color:#fff;z-index:5;overflow:auto}
+@media(max-width:640px){.ec{position:relative;inset:auto;padding:22px 16px}.vw.done video{display:none}}
+.ec.on{display:flex;animation:ecin .45s ease-out}
+@keyframes ecin{from{opacity:0;transform:scale(.97)}to{opacity:1;transform:none}}
+.ec h3{font-size:clamp(22px,4.6vw,40px);font-weight:800;line-height:1.12;letter-spacing:-.01em}
+.ec h3 span{color:#82CCFA}
+.ec p.sub{margin-top:8px;font-size:clamp(14px,2.3vw,20px);color:#cfe6fb;line-height:1.35}
+.ec ol{list-style:none;margin:clamp(10px,2vw,20px) 0 0;display:grid;gap:8px;text-align:left;width:min(560px,100%)}
+.ec li{display:flex;gap:12px;align-items:center;background:rgba(255,255,255,.07);border:1px solid rgba(130,204,250,.25);border-radius:11px;padding:clamp(8px,1.6vw,13px) 14px;font-size:clamp(13px,2vw,17px);font-weight:600}
+.ec li b{flex:0 0 auto;width:28px;height:28px;border-radius:50%;background:#0446F1;display:grid;place-items:center;font-size:14px}
+.ec a.go{margin-top:clamp(10px,2vw,18px);display:inline-block;background:#0446F1;color:#fff;text-decoration:none;font-weight:800;font-size:clamp(14px,2.2vw,18px);padding:12px 26px;border-radius:9px}
+.ec .small{margin-top:10px;font-size:clamp(12px,1.8vw,14px);color:#a8b3d6}
+.ec .small a,.ec .small button{color:#82CCFA;background:none;border:0;border-bottom:1px solid rgba(130,204,250,.5);font:inherit;cursor:pointer;text-decoration:none;padding:0}
+</style>
+<script>
+(function(){
+  var CUT=11.24, v=document.querySelector('video'); if(!v) return;
+  var w=document.createElement('div'); w.className='vw'; v.parentNode.insertBefore(w,v); w.appendChild(v);
+  var ec=document.createElement('div'); ec.className='ec'; ec.setAttribute('role','dialog'); ec.setAttribute('aria-label','Next step');
+  ec.innerHTML='<h3>What are you <span>afraid</span> of?</h3><p class="sub">You\'ve got nothing to lose but time and money.</p>'
+   +'<ol><li><b>1</b>Sign your agreement</li><li><b>2</b>Email your accounts to info@swrecovery.com</li></ol>'
+   +'<a class="go" href="mailto:info@swrecovery.com?subject=Please%20send%20me%20my%20agreement&body=Hi%20SWRS%2C%20please%20send%20me%20my%20agreement%20so%20I%20can%20sign%20and%20send%20my%20accounts.">Get my agreement</a>'
+   +'<div class="small">Already signed? <a href="mailto:info@swrecovery.com?subject=Placing%20accounts">Send your accounts</a> &middot; <button type="button" id="ecre">Watch again</button></div>';
+  w.appendChild(ec); var shown=false;
+  function show(){ if(shown) return; shown=true; v.pause(); try{ if(document.fullscreenElement) document.exitFullscreen(); }catch(e){} v.removeAttribute('controls'); w.classList.add('done'); ec.classList.add('on'); }
+  v.addEventListener('timeupdate',function(){ if(!shown && v.currentTime>=CUT-0.15) show(); });
+  v.addEventListener('ended',show);
+  ec.querySelector('#ecre').addEventListener('click',function(){ shown=false; w.classList.remove('done'); ec.classList.remove('on'); v.setAttribute('controls',''); v.currentTime=0; v.play(); });
 })();
 </script>
 </body>
