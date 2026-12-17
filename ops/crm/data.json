@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T03:28:48+00:00",
+ "generated": "2026-12-17T11:21:09+00:00",
  "lead_count_actual": 17241,
  "status": {
   "cancelled": 5546,
@@ -17,19 +17,19 @@
   "open": 7861,
   "stale_60": 6149,
   "stale_threshold_days": 60,
-  "never_contacted": 3270,
+  "never_contacted": 3269,
   "overdue": 2647
  },
  "rep_board": {
   "Steven Dietz": {
-   "open": 4907,
+   "open": 4906,
    "value": 47453487.019999996,
    "overdue": 465,
-   "d0_30": 421,
+   "d0_30": 422,
    "d31_90": 192,
    "d91_180": 555,
    "d180_plus": 787,
-   "never": 2952
+   "never": 2950
   },
   "Hunter Howard": {
    "open": 2365,
@@ -51,6 +51,16 @@
    "d180_plus": 1,
    "never": 109
   },
+  "Brenn Morrow": {
+   "open": 150,
+   "value": 8496949.32,
+   "overdue": 92,
+   "d0_30": 86,
+   "d31_90": 35,
+   "d91_180": 4,
+   "d180_plus": 0,
+   "never": 25
+  },
   "(unassigned)": {
    "open": 150,
    "value": 0.0,
@@ -60,16 +70,6 @@
    "d91_180": 0,
    "d180_plus": 0,
    "never": 148
-  },
-  "Brenn Morrow": {
-   "open": 149,
-   "value": 8496949.32,
-   "overdue": 92,
-   "d0_30": 86,
-   "d31_90": 35,
-   "d91_180": 4,
-   "d180_plus": 0,
-   "never": 24
   },
   "Raymond Davidson": {
    "open": 121,
@@ -208,7 +208,7 @@
    "owner": "Steven Dietz",
    "pipeline": "Default Pipeline",
    "stage": "Lead",
-   "days": 197,
+   "days": 198,
    "never": true,
    "value": 0.0
   },
@@ -422,6 +422,17 @@
    "value": 0.0
   },
   {
+   "name": "VSI Real Estate Group, LLC",
+   "number": "18039",
+   "url": "https://app.nutshell.com/lead/18039",
+   "owner": "Steven Dietz",
+   "pipeline": "Default Pipeline",
+   "stage": "Pitch",
+   "days": 155,
+   "never": false,
+   "value": 0.0
+  },
+  {
    "name": "Hue Condo Association",
    "number": "18041",
    "url": "https://app.nutshell.com/lead/18041",
@@ -497,17 +508,6 @@
    "days": 154,
    "never": false,
    "value": 9024.31
-  },
-  {
-   "name": "VSI Real Estate Group, LLC",
-   "number": "18039",
-   "url": "https://app.nutshell.com/lead/18039",
-   "owner": "Steven Dietz",
-   "pipeline": "Default Pipeline",
-   "stage": "Pitch",
-   "days": 154,
-   "never": false,
-   "value": 0.0
   },
   {
    "name": "Dinamicka Development",
@@ -1038,6 +1038,17 @@
    "value": 0.0
   },
   {
+   "name": "Petter Lee",
+   "number": "34776",
+   "url": "https://app.nutshell.com/lead/34776",
+   "owner": "Paid Media CFATX",
+   "pipeline": "Default Pipeline",
+   "stage": "Lead",
+   "days": 125,
+   "never": true,
+   "value": 0.0
+  },
+  {
    "name": "Coleman Dental",
    "number": "34662",
    "url": "https://app.nutshell.com/lead/34662",
@@ -1079,17 +1090,6 @@
    "stage": "Pitch",
    "days": 124,
    "never": false,
-   "value": 0.0
-  },
-  {
-   "name": "Petter Lee",
-   "number": "34776",
-   "url": "https://app.nutshell.com/lead/34776",
-   "owner": "Paid Media CFATX",
-   "pipeline": "Default Pipeline",
-   "stage": "Lead",
-   "days": 124,
-   "never": true,
    "value": 0.0
   },
   {
@@ -1533,9 +1533,9 @@
    "value": 0.0
   },
   {
-   "name": "Caliber Claim Adjusters LLC",
-   "number": "35218",
-   "url": "https://app.nutshell.com/lead/35218",
+   "name": "Foresight Food",
+   "number": "34975",
+   "url": "https://app.nutshell.com/lead/34975",
    "owner": "Hunter Howard",
    "pipeline": "Default Pipeline",
    "stage": "Lead",
@@ -1544,13 +1544,13 @@
    "value": 0.0
   },
   {
-   "name": "Foresight Food",
-   "number": "34975",
-   "url": "https://app.nutshell.com/lead/34975",
+   "name": "Caliber Claim Adjusters LLC",
+   "number": "35218",
+   "url": "https://app.nutshell.com/lead/35218",
    "owner": "Hunter Howard",
    "pipeline": "Default Pipeline",
    "stage": "Lead",
-   "days": 103,
+   "days": 104,
    "never": false,
    "value": 0.0
   },
@@ -1575,6 +1575,17 @@
    "days": 98,
    "never": false,
    "value": 0.0
+  },
+  {
+   "name": "MADZENNY, LLC",
+   "number": "35331",
+   "url": "https://app.nutshell.com/lead/35331",
+   "owner": "Steven Dietz",
+   "pipeline": "Default Pipeline",
+   "stage": "Lead",
+   "days": 98,
+   "never": true,
+   "value": 12890.0
   },
   {
    "name": "2330 Edenborn Ave 213",
@@ -1608,17 +1619,6 @@
    "days": 97,
    "never": false,
    "value": 0.0
-  },
-  {
-   "name": "MADZENNY, LLC",
-   "number": "35331",
-   "url": "https://app.nutshell.com/lead/35331",
-   "owner": "Steven Dietz",
-   "pipeline": "Default Pipeline",
-   "stage": "Lead",
-   "days": 97,
-   "never": true,
-   "value": 12890.0
   },
   {
    "name": "The Storage Depot",
@@ -1671,7 +1671,7 @@
    "owner": "Steven Dietz",
    "pipeline": "Default Pipeline",
    "stage": "Lead",
-   "days": 89,
+   "days": 90,
    "never": false,
    "value": 0.0
   },
@@ -1682,7 +1682,7 @@
    "owner": "Steven Dietz",
    "pipeline": "Default Pipeline",
    "stage": "Pitch",
-   "days": 88,
+   "days": 89,
    "never": false,
    "value": 0.0
   },
@@ -1858,9 +1858,9 @@
  "stale_scope_total": 180,
  "attribution_90d": {
   "(no source set)": {
-   "leads": 1280,
-   "won": 208,
-   "value": 33989784.64
+   "leads": 1277,
+   "won": 207,
+   "value": 33989684.64
   },
   "organic": {
    "leads": 349,
@@ -1999,9 +1999,9 @@
   }
  },
  "source_coverage_90d": {
-  "leads": 1611,
+  "leads": 1608,
   "with_source": 331,
-  "pct": 20.5
+  "pct": 20.6
  },
  "new_leads_by_week": {
   "2026-09-21": 49,
