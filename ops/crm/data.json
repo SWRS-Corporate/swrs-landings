@@ -1,42 +1,42 @@
 {
- "generated": "2026-12-28T11:31:02+00:00",
- "lead_count_actual": 17344,
+ "generated": "2026-12-28T17:20:51+00:00",
+ "lead_count_actual": 17348,
  "status": {
-  "cancelled": 5571,
+  "cancelled": 5576,
   "lost": 530,
-  "open": 7920,
+  "open": 7917,
   "pending": 62,
-  "won": 3261
+  "won": 3263
  },
  "win_rate": 34.8,
- "won": 3261,
- "lost": 6101,
- "open_value": 79766799.35,
+ "won": 3263,
+ "lost": 6106,
+ "open_value": 79664997.35,
  "avg_cycle_days": 66,
  "aging": {
-  "open": 7920,
-  "stale_60": 6302,
+  "open": 7917,
+  "stale_60": 6315,
   "stale_threshold_days": 60,
-  "never_contacted": 3276,
-  "overdue": 2733
+  "never_contacted": 3277,
+  "overdue": 2732
  },
  "rep_board": {
   "Steven Dietz": {
-   "open": 4956,
+   "open": 4959,
    "value": 48559887.019999996,
    "overdue": 503,
-   "d0_30": 380,
-   "d31_90": 260,
-   "d91_180": 518,
+   "d0_30": 384,
+   "d31_90": 257,
+   "d91_180": 519,
    "d180_plus": 839,
-   "never": 2959
+   "never": 2960
   },
   "Hunter Howard": {
-   "open": 2367,
+   "open": 2366,
    "value": 20538591.800000004,
-   "overdue": 1842,
-   "d0_30": 493,
-   "d31_90": 243,
+   "overdue": 1843,
+   "d0_30": 507,
+   "d31_90": 228,
    "d91_180": 49,
    "d180_plus": 1568,
    "never": 14
@@ -45,37 +45,37 @@
    "open": 163,
    "value": 35800.0,
    "overdue": 159,
-   "d0_30": 3,
-   "d31_90": 8,
-   "d91_180": 42,
+   "d0_30": 5,
+   "d31_90": 7,
+   "d91_180": 41,
    "d180_plus": 1,
    "never": 109
-  },
-  "Brenn Morrow": {
-   "open": 152,
-   "value": 7799487.159999999,
-   "overdue": 106,
-   "d0_30": 79,
-   "d31_90": 42,
-   "d91_180": 5,
-   "d180_plus": 0,
-   "never": 26
   },
   "(unassigned)": {
    "open": 150,
    "value": 0.0,
    "overdue": 0,
-   "d0_30": 1,
-   "d31_90": 1,
+   "d0_30": 2,
+   "d31_90": 0,
    "d91_180": 0,
    "d180_plus": 0,
    "never": 148
   },
+  "Brenn Morrow": {
+   "open": 148,
+   "value": 7699385.159999999,
+   "overdue": 104,
+   "d0_30": 77,
+   "d31_90": 40,
+   "d91_180": 5,
+   "d180_plus": 0,
+   "never": 26
+  },
   "Raymond Davidson": {
-   "open": 126,
-   "value": 2833033.37,
+   "open": 125,
+   "value": 2831333.37,
    "overdue": 117,
-   "d0_30": 37,
+   "d0_30": 36,
    "d31_90": 73,
    "d91_180": 0,
    "d180_plus": 0,
@@ -114,10 +114,10 @@
  },
  "pipelines_live": {
   "CallRail": {
-   "open": 4030,
+   "open": 4033,
    "value": 0.0,
    "stages": {
-    "CallRail Stage": 4030
+    "CallRail Stage": 4033
    }
   },
   "AimLogic - Visited Website": {
@@ -129,16 +129,16 @@
    }
   },
   "Default Pipeline": {
-   "open": 971,
-   "value": 53413735.870000005,
+   "open": 965,
+   "value": 53311933.870000005,
    "stages": {
-    "Lead": 554,
-    "Contract Review": 128,
-    "Pitch": 124,
+    "Lead": 551,
+    "Contract Review": 127,
+    "Pitch": 123,
     "Virtual Meeting Booked": 98,
     "Quote": 58,
-    "Ready To Onboard": 4,
     "Placement(s) Confirmed": 3,
+    "Ready To Onboard": 3,
     "Closed": 2
    }
   },
@@ -241,7 +241,7 @@
    "owner": "Paid Media CFATX",
    "pipeline": "Default Pipeline",
    "stage": "Lead",
-   "days": 184,
+   "days": 185,
    "never": true,
    "value": 0.0
   },
@@ -296,7 +296,7 @@
    "owner": "Steven Dietz",
    "pipeline": "Default Pipeline",
    "stage": "Virtual Meeting Booked",
-   "days": 167,
+   "days": 168,
    "never": false,
    "value": 0.0
   },
@@ -411,6 +411,17 @@
    "value": 0.0
   },
   {
+   "name": "Investar Real Estate Services, Inc",
+   "number": "17874",
+   "url": "https://app.nutshell.com/lead/17874",
+   "owner": "Steven Dietz",
+   "pipeline": "Default Pipeline",
+   "stage": "Quote",
+   "days": 166,
+   "never": false,
+   "value": 9024.31
+  },
+  {
    "name": "First Learning",
    "number": "17921",
    "url": "https://app.nutshell.com/lead/17921",
@@ -455,12 +466,111 @@
    "value": 10000.0
   },
   {
+   "name": "Dinamicka Development",
+   "number": "18784",
+   "url": "https://app.nutshell.com/lead/18784",
+   "owner": "Steven Dietz",
+   "pipeline": "Default Pipeline",
+   "stage": "Quote",
+   "days": 166,
+   "never": false,
+   "value": 30000.0
+  },
+  {
    "name": "50Pros",
    "number": "20475",
    "url": "https://app.nutshell.com/lead/20475",
    "owner": "Steven Dietz",
    "pipeline": "Default Pipeline",
    "stage": "Virtual Meeting Booked",
+   "days": 166,
+   "never": false,
+   "value": 0.0
+  },
+  {
+   "name": "Performance Property Management",
+   "number": "21912",
+   "url": "https://app.nutshell.com/lead/21912",
+   "owner": "Steven Dietz",
+   "pipeline": "Default Pipeline",
+   "stage": "Virtual Meeting Booked",
+   "days": 166,
+   "never": false,
+   "value": 0.0
+  },
+  {
+   "name": "SEO Agencey",
+   "number": "22012",
+   "url": "https://app.nutshell.com/lead/22012",
+   "owner": "Steven Dietz",
+   "pipeline": "Default Pipeline",
+   "stage": "Lead",
+   "days": 166,
+   "never": false,
+   "value": 0.0
+  },
+  {
+   "name": "RDS Investments & Development",
+   "number": "22268",
+   "url": "https://app.nutshell.com/lead/22268",
+   "owner": "Steven Dietz",
+   "pipeline": "Default Pipeline",
+   "stage": "Lead",
+   "days": 166,
+   "never": false,
+   "value": 195242.92
+  },
+  {
+   "name": "University of Tulsa",
+   "number": "22738",
+   "url": "https://app.nutshell.com/lead/22738",
+   "owner": "Steven Dietz",
+   "pipeline": "Default Pipeline",
+   "stage": "Quote",
+   "days": 166,
+   "never": false,
+   "value": 6000.0
+  },
+  {
+   "name": "The Junkluggers of Brazos Valley",
+   "number": "22809",
+   "url": "https://app.nutshell.com/lead/22809",
+   "owner": "Steven Dietz",
+   "pipeline": "Default Pipeline",
+   "stage": "Lead",
+   "days": 166,
+   "never": false,
+   "value": 0.0
+  },
+  {
+   "name": "AllPhase Real Estate",
+   "number": "23734",
+   "url": "https://app.nutshell.com/lead/23734",
+   "owner": "Steven Dietz",
+   "pipeline": "Default Pipeline",
+   "stage": "Virtual Meeting Booked",
+   "days": 166,
+   "never": false,
+   "value": 0.0
+  },
+  {
+   "name": "Stream Realty Partners",
+   "number": "24016",
+   "url": "https://app.nutshell.com/lead/24016",
+   "owner": "Steven Dietz",
+   "pipeline": "Default Pipeline",
+   "stage": "Quote",
+   "days": 166,
+   "never": false,
+   "value": 10000.0
+  },
+  {
+   "name": "ESC Home-Services Inc",
+   "number": "24135",
+   "url": "https://app.nutshell.com/lead/24135",
+   "owner": "Steven Dietz",
+   "pipeline": "Default Pipeline",
+   "stage": "Lead",
    "days": 166,
    "never": false,
    "value": 0.0
@@ -475,6 +585,17 @@
    "days": 166,
    "never": false,
    "value": 51000.0
+  },
+  {
+   "name": "Helpful Hands Handyman Services",
+   "number": "30243",
+   "url": "https://app.nutshell.com/lead/30243",
+   "owner": "Steven Dietz",
+   "pipeline": "Default Pipeline",
+   "stage": "Pitch",
+   "days": 166,
+   "never": false,
+   "value": 10000.0
   },
   {
    "name": "ISACA",
@@ -499,26 +620,70 @@
    "value": 0.0
   },
   {
-   "name": "Investar Real Estate Services, Inc",
-   "number": "17874",
-   "url": "https://app.nutshell.com/lead/17874",
+   "name": "Hunter Service Group",
+   "number": "31294",
+   "url": "https://app.nutshell.com/lead/31294",
    "owner": "Steven Dietz",
    "pipeline": "Default Pipeline",
-   "stage": "Quote",
-   "days": 165,
+   "stage": "Lead",
+   "days": 166,
    "never": false,
-   "value": 9024.31
+   "value": 0.0
   },
   {
-   "name": "Dinamicka Development",
-   "number": "18784",
-   "url": "https://app.nutshell.com/lead/18784",
+   "name": "Bay State Properties NY LLC",
+   "number": "31454",
+   "url": "https://app.nutshell.com/lead/31454",
+   "owner": "Steven Dietz",
+   "pipeline": "Default Pipeline",
+   "stage": "Virtual Meeting Booked",
+   "days": 166,
+   "never": false,
+   "value": 0.0
+  },
+  {
+   "name": "Private owner of single family home",
+   "number": "33749",
+   "url": "https://app.nutshell.com/lead/33749",
+   "owner": "Steven Dietz",
+   "pipeline": "Default Pipeline",
+   "stage": "Quote",
+   "days": 166,
+   "never": false,
+   "value": 0.0
+  },
+  {
+   "name": "FLiiP",
+   "number": "17351",
+   "url": "https://app.nutshell.com/lead/17351",
+   "owner": "Steven Dietz",
+   "pipeline": "Default Pipeline",
+   "stage": "Pitch",
+   "days": 165,
+   "never": false,
+   "value": 0.0
+  },
+  {
+   "name": "Accurate America",
+   "number": "17889",
+   "url": "https://app.nutshell.com/lead/17889",
    "owner": "Steven Dietz",
    "pipeline": "Default Pipeline",
    "stage": "Quote",
    "days": 165,
    "never": false,
-   "value": 30000.0
+   "value": 0.0
+  },
+  {
+   "name": "Seagrass Cottages at Northshore",
+   "number": "20267",
+   "url": "https://app.nutshell.com/lead/20267",
+   "owner": "Steven Dietz",
+   "pipeline": "Default Pipeline",
+   "stage": "Pitch",
+   "days": 165,
+   "never": false,
+   "value": 0.0
   },
   {
    "name": "Azalea Pediatrics",
@@ -532,9 +697,20 @@
    "value": 0.0
   },
   {
-   "name": "Performance Property Management",
-   "number": "21912",
-   "url": "https://app.nutshell.com/lead/21912",
+   "name": "Revive Mental Health Solutions LLC",
+   "number": "22693",
+   "url": "https://app.nutshell.com/lead/22693",
+   "owner": "Steven Dietz",
+   "pipeline": "Default Pipeline",
+   "stage": "Quote",
+   "days": 165,
+   "never": false,
+   "value": 0.0
+  },
+  {
+   "name": "Kory Walters",
+   "number": "24143",
+   "url": "https://app.nutshell.com/lead/24143",
    "owner": "Steven Dietz",
    "pipeline": "Default Pipeline",
    "stage": "Virtual Meeting Booked",
@@ -543,53 +719,9 @@
    "value": 0.0
   },
   {
-   "name": "SEO Agencey",
-   "number": "22012",
-   "url": "https://app.nutshell.com/lead/22012",
-   "owner": "Steven Dietz",
-   "pipeline": "Default Pipeline",
-   "stage": "Lead",
-   "days": 165,
-   "never": false,
-   "value": 0.0
-  },
-  {
-   "name": "RDS Investments & Development",
-   "number": "22268",
-   "url": "https://app.nutshell.com/lead/22268",
-   "owner": "Steven Dietz",
-   "pipeline": "Default Pipeline",
-   "stage": "Lead",
-   "days": 165,
-   "never": false,
-   "value": 195242.92
-  },
-  {
-   "name": "University of Tulsa",
-   "number": "22738",
-   "url": "https://app.nutshell.com/lead/22738",
-   "owner": "Steven Dietz",
-   "pipeline": "Default Pipeline",
-   "stage": "Quote",
-   "days": 165,
-   "never": false,
-   "value": 6000.0
-  },
-  {
-   "name": "The Junkluggers of Brazos Valley",
-   "number": "22809",
-   "url": "https://app.nutshell.com/lead/22809",
-   "owner": "Steven Dietz",
-   "pipeline": "Default Pipeline",
-   "stage": "Lead",
-   "days": 165,
-   "never": false,
-   "value": 0.0
-  },
-  {
-   "name": "AllPhase Real Estate",
-   "number": "23734",
-   "url": "https://app.nutshell.com/lead/23734",
+   "name": "Gulf Winds International",
+   "number": "33786",
+   "url": "https://app.nutshell.com/lead/33786",
    "owner": "Steven Dietz",
    "pipeline": "Default Pipeline",
    "stage": "Virtual Meeting Booked",
@@ -598,67 +730,12 @@
    "value": 0.0
   },
   {
-   "name": "Stream Realty Partners",
-   "number": "24016",
-   "url": "https://app.nutshell.com/lead/24016",
-   "owner": "Steven Dietz",
-   "pipeline": "Default Pipeline",
-   "stage": "Quote",
-   "days": 165,
-   "never": false,
-   "value": 10000.0
-  },
-  {
-   "name": "ESC Home-Services Inc",
-   "number": "24135",
-   "url": "https://app.nutshell.com/lead/24135",
-   "owner": "Steven Dietz",
-   "pipeline": "Default Pipeline",
-   "stage": "Lead",
-   "days": 165,
-   "never": false,
-   "value": 0.0
-  },
-  {
-   "name": "Helpful Hands Handyman Services",
-   "number": "30243",
-   "url": "https://app.nutshell.com/lead/30243",
-   "owner": "Steven Dietz",
-   "pipeline": "Default Pipeline",
-   "stage": "Pitch",
-   "days": 165,
-   "never": false,
-   "value": 10000.0
-  },
-  {
-   "name": "Hunter Service Group",
-   "number": "31294",
-   "url": "https://app.nutshell.com/lead/31294",
-   "owner": "Steven Dietz",
-   "pipeline": "Default Pipeline",
-   "stage": "Lead",
-   "days": 165,
-   "never": false,
-   "value": 0.0
-  },
-  {
-   "name": "Bay State Properties NY LLC",
-   "number": "31454",
-   "url": "https://app.nutshell.com/lead/31454",
+   "name": "CCI Holdings 2",
+   "number": "33986",
+   "url": "https://app.nutshell.com/lead/33986",
    "owner": "Steven Dietz",
    "pipeline": "Default Pipeline",
    "stage": "Virtual Meeting Booked",
-   "days": 165,
-   "never": false,
-   "value": 0.0
-  },
-  {
-   "name": "Private owner of single family home",
-   "number": "33749",
-   "url": "https://app.nutshell.com/lead/33749",
-   "owner": "Steven Dietz",
-   "pipeline": "Default Pipeline",
-   "stage": "Quote",
    "days": 165,
    "never": false,
    "value": 0.0
@@ -667,17 +744,6 @@
    "name": "Haroks Management Company",
    "number": "17069",
    "url": "https://app.nutshell.com/lead/17069",
-   "owner": "Steven Dietz",
-   "pipeline": "Default Pipeline",
-   "stage": "Pitch",
-   "days": 164,
-   "never": false,
-   "value": 0.0
-  },
-  {
-   "name": "FLiiP",
-   "number": "17351",
-   "url": "https://app.nutshell.com/lead/17351",
    "owner": "Steven Dietz",
    "pipeline": "Default Pipeline",
    "stage": "Pitch",
@@ -697,75 +763,9 @@
    "value": 0.0
   },
   {
-   "name": "Accurate America",
-   "number": "17889",
-   "url": "https://app.nutshell.com/lead/17889",
-   "owner": "Steven Dietz",
-   "pipeline": "Default Pipeline",
-   "stage": "Quote",
-   "days": 164,
-   "never": false,
-   "value": 0.0
-  },
-  {
-   "name": "Seagrass Cottages at Northshore",
-   "number": "20267",
-   "url": "https://app.nutshell.com/lead/20267",
-   "owner": "Steven Dietz",
-   "pipeline": "Default Pipeline",
-   "stage": "Pitch",
-   "days": 164,
-   "never": false,
-   "value": 0.0
-  },
-  {
-   "name": "Revive Mental Health Solutions LLC",
-   "number": "22693",
-   "url": "https://app.nutshell.com/lead/22693",
-   "owner": "Steven Dietz",
-   "pipeline": "Default Pipeline",
-   "stage": "Quote",
-   "days": 164,
-   "never": false,
-   "value": 0.0
-  },
-  {
-   "name": "Kory Walters",
-   "number": "24143",
-   "url": "https://app.nutshell.com/lead/24143",
-   "owner": "Steven Dietz",
-   "pipeline": "Default Pipeline",
-   "stage": "Virtual Meeting Booked",
-   "days": 164,
-   "never": false,
-   "value": 0.0
-  },
-  {
    "name": "Diamond Door Realty",
    "number": "28704",
    "url": "https://app.nutshell.com/lead/28704",
-   "owner": "Steven Dietz",
-   "pipeline": "Default Pipeline",
-   "stage": "Virtual Meeting Booked",
-   "days": 164,
-   "never": false,
-   "value": 0.0
-  },
-  {
-   "name": "Gulf Winds International",
-   "number": "33786",
-   "url": "https://app.nutshell.com/lead/33786",
-   "owner": "Steven Dietz",
-   "pipeline": "Default Pipeline",
-   "stage": "Virtual Meeting Booked",
-   "days": 164,
-   "never": false,
-   "value": 0.0
-  },
-  {
-   "name": "CCI Holdings 2",
-   "number": "33986",
-   "url": "https://app.nutshell.com/lead/33986",
    "owner": "Steven Dietz",
    "pipeline": "Default Pipeline",
    "stage": "Virtual Meeting Booked",
@@ -807,6 +807,17 @@
    "value": 0.0
   },
   {
+   "name": "A-1 Inc. Exterminators & Tidewater Crawl",
+   "number": "32757",
+   "url": "https://app.nutshell.com/lead/32757",
+   "owner": "Steven Dietz",
+   "pipeline": "Default Pipeline",
+   "stage": "Pitch",
+   "days": 158,
+   "never": false,
+   "value": 0.0
+  },
+  {
    "name": "Daniel Dyas",
    "number": "34349",
    "url": "https://app.nutshell.com/lead/34349",
@@ -818,24 +829,13 @@
    "value": 0.0
   },
   {
-   "name": "A-1 Inc. Exterminators & Tidewater Crawl",
-   "number": "32757",
-   "url": "https://app.nutshell.com/lead/32757",
-   "owner": "Steven Dietz",
-   "pipeline": "Default Pipeline",
-   "stage": "Pitch",
-   "days": 157,
-   "never": false,
-   "value": 0.0
-  },
-  {
    "name": "Douglasville Properties",
    "number": "21683",
    "url": "https://app.nutshell.com/lead/21683",
    "owner": "Steven Dietz",
    "pipeline": "Default Pipeline",
    "stage": "Lead",
-   "days": 156,
+   "days": 157,
    "never": false,
    "value": 0.0
   },
@@ -857,7 +857,7 @@
    "owner": "Steven Dietz",
    "pipeline": "Default Pipeline",
    "stage": "Virtual Meeting Booked",
-   "days": 149,
+   "days": 150,
    "never": false,
    "value": 0.0
   },
@@ -890,7 +890,7 @@
    "owner": "Steven Dietz",
    "pipeline": "Default Pipeline",
    "stage": "Pitch",
-   "days": 144,
+   "days": 145,
    "never": false,
    "value": 0.0
   },
@@ -906,21 +906,21 @@
    "value": 0.0
   },
   {
-   "name": "Personal Rental",
-   "number": "34616",
-   "url": "https://app.nutshell.com/lead/34616",
-   "owner": "Bryson Stevens",
-   "pipeline": "Default Pipeline",
-   "stage": "Lead",
-   "days": 139,
-   "never": false,
-   "value": 0.0
-  },
-  {
    "name": "Tampa Bay Property Management Group Inc.",
    "number": "34637",
    "url": "https://app.nutshell.com/lead/34637",
    "owner": "Hunter Howard",
+   "pipeline": "Default Pipeline",
+   "stage": "Lead",
+   "days": 140,
+   "never": false,
+   "value": 0.0
+  },
+  {
+   "name": "Personal Rental",
+   "number": "34616",
+   "url": "https://app.nutshell.com/lead/34616",
+   "owner": "Bryson Stevens",
    "pipeline": "Default Pipeline",
    "stage": "Lead",
    "days": 139,
@@ -934,7 +934,7 @@
    "owner": "Hunter Howard",
    "pipeline": "Default Pipeline",
    "stage": "Lead",
-   "days": 138,
+   "days": 139,
    "never": false,
    "value": 0.0
   },
@@ -942,6 +942,17 @@
    "name": "Xtreme Krav Maga",
    "number": "34642",
    "url": "https://app.nutshell.com/lead/34642",
+   "owner": "Hunter Howard",
+   "pipeline": "Default Pipeline",
+   "stage": "Lead",
+   "days": 139,
+   "never": false,
+   "value": 0.0
+  },
+  {
+   "name": "Kids R Kids Landstar",
+   "number": "34677",
+   "url": "https://app.nutshell.com/lead/34677",
    "owner": "Hunter Howard",
    "pipeline": "Default Pipeline",
    "stage": "Lead",
@@ -957,17 +968,6 @@
    "pipeline": "Default Pipeline",
    "stage": "Lead",
    "days": 138,
-   "never": false,
-   "value": 0.0
-  },
-  {
-   "name": "Kids R Kids Landstar",
-   "number": "34677",
-   "url": "https://app.nutshell.com/lead/34677",
-   "owner": "Hunter Howard",
-   "pipeline": "Default Pipeline",
-   "stage": "Lead",
-   "days": 137,
    "never": false,
    "value": 0.0
   },
@@ -1000,7 +1000,7 @@
    "owner": "Hunter Howard",
    "pipeline": "Default Pipeline",
    "stage": "Lead",
-   "days": 136,
+   "days": 137,
    "never": false,
    "value": 0.0
   },
@@ -1011,7 +1011,7 @@
    "owner": "Steven Dietz",
    "pipeline": "Default Pipeline",
    "stage": "Lead",
-   "days": 136,
+   "days": 137,
    "never": false,
    "value": 0.0
   },
@@ -1022,7 +1022,7 @@
    "owner": "Hunter Howard",
    "pipeline": "Default Pipeline",
    "stage": "Lead",
-   "days": 136,
+   "days": 137,
    "never": false,
    "value": 0.0
   },
@@ -1033,6 +1033,39 @@
    "owner": "Steven Dietz",
    "pipeline": "Default Pipeline",
    "stage": "Lead",
+   "days": 137,
+   "never": false,
+   "value": 0.0
+  },
+  {
+   "name": "Coleman Dental",
+   "number": "34662",
+   "url": "https://app.nutshell.com/lead/34662",
+   "owner": "Steven Dietz",
+   "pipeline": "Default Pipeline",
+   "stage": "Lead",
+   "days": 136,
+   "never": false,
+   "value": 0.0
+  },
+  {
+   "name": "DRIVE NOW AUTO SALES",
+   "number": "34746",
+   "url": "https://app.nutshell.com/lead/34746",
+   "owner": "Hunter Howard",
+   "pipeline": "Default Pipeline",
+   "stage": "Lead",
+   "days": 136,
+   "never": false,
+   "value": 0.0
+  },
+  {
+   "name": "Ignite Creative Services LLC",
+   "number": "34758",
+   "url": "https://app.nutshell.com/lead/34758",
+   "owner": "Steven Dietz",
+   "pipeline": "Default Pipeline",
+   "stage": "Pitch",
    "days": 136,
    "never": false,
    "value": 0.0
@@ -1049,45 +1082,12 @@
    "value": 0.0
   },
   {
-   "name": "Coleman Dental",
-   "number": "34662",
-   "url": "https://app.nutshell.com/lead/34662",
-   "owner": "Steven Dietz",
-   "pipeline": "Default Pipeline",
-   "stage": "Lead",
-   "days": 135,
-   "never": false,
-   "value": 0.0
-  },
-  {
-   "name": "DRIVE NOW AUTO SALES",
-   "number": "34746",
-   "url": "https://app.nutshell.com/lead/34746",
-   "owner": "Hunter Howard",
-   "pipeline": "Default Pipeline",
-   "stage": "Lead",
-   "days": 135,
-   "never": false,
-   "value": 0.0
-  },
-  {
    "name": "Scott M. Brown & Associates",
    "number": "34757",
    "url": "https://app.nutshell.com/lead/34757",
    "owner": "Hunter Howard",
    "pipeline": "Default Pipeline",
    "stage": "Lead",
-   "days": 135,
-   "never": false,
-   "value": 0.0
-  },
-  {
-   "name": "Ignite Creative Services LLC",
-   "number": "34758",
-   "url": "https://app.nutshell.com/lead/34758",
-   "owner": "Steven Dietz",
-   "pipeline": "Default Pipeline",
-   "stage": "Pitch",
    "days": 135,
    "never": false,
    "value": 0.0
@@ -1126,24 +1126,13 @@
    "value": 0.0
   },
   {
-   "name": "Blanchard Refrigeration Contractors, Inc.",
-   "number": "34587",
-   "url": "https://app.nutshell.com/lead/34587",
-   "owner": "Steven Dietz",
-   "pipeline": "Default Pipeline",
-   "stage": "Lead",
-   "days": 131,
-   "never": false,
-   "value": 42000.0
-  },
-  {
    "name": "Peter Sun",
    "number": "34802",
    "url": "https://app.nutshell.com/lead/34802",
    "owner": "Hunter Howard",
    "pipeline": "Default Pipeline",
    "stage": "Lead",
-   "days": 131,
+   "days": 132,
    "never": false,
    "value": 0.0
   },
@@ -1154,9 +1143,20 @@
    "owner": "Steven Dietz",
    "pipeline": "Default Pipeline",
    "stage": "Virtual Meeting Booked",
-   "days": 131,
+   "days": 132,
    "never": false,
    "value": 0.0
+  },
+  {
+   "name": "Blanchard Refrigeration Contractors, Inc.",
+   "number": "34587",
+   "url": "https://app.nutshell.com/lead/34587",
+   "owner": "Steven Dietz",
+   "pipeline": "Default Pipeline",
+   "stage": "Lead",
+   "days": 131,
+   "never": false,
+   "value": 42000.0
   },
   {
    "name": "acquisitionnexusly.com",
@@ -1198,7 +1198,7 @@
    "owner": "Steven Dietz",
    "pipeline": "Default Pipeline",
    "stage": "Lead",
-   "days": 126,
+   "days": 127,
    "never": false,
    "value": 0.0
   },
@@ -1209,7 +1209,7 @@
    "owner": "Steven Dietz",
    "pipeline": "Default Pipeline",
    "stage": "Lead",
-   "days": 126,
+   "days": 127,
    "never": false,
    "value": 0.0
   },
@@ -1220,7 +1220,7 @@
    "owner": "Steven Dietz",
    "pipeline": "Default Pipeline",
    "stage": "Lead",
-   "days": 126,
+   "days": 127,
    "never": false,
    "value": 0.0
   },
@@ -1231,9 +1231,42 @@
    "owner": "Bryson Stevens",
    "pipeline": "Default Pipeline",
    "stage": "Lead",
-   "days": 126,
+   "days": 127,
    "never": false,
    "value": 0.0
+  },
+  {
+   "name": "The Cleaning Authority",
+   "number": "33739",
+   "url": "https://app.nutshell.com/lead/33739",
+   "owner": "Steven Dietz",
+   "pipeline": "Default Pipeline",
+   "stage": "Lead",
+   "days": 127,
+   "never": false,
+   "value": 0.0
+  },
+  {
+   "name": "Columbia Bank",
+   "number": "33883",
+   "url": "https://app.nutshell.com/lead/33883",
+   "owner": "Steven Dietz",
+   "pipeline": "Default Pipeline",
+   "stage": "Lead",
+   "days": 127,
+   "never": false,
+   "value": 0.0
+  },
+  {
+   "name": "PCAM, LLC (Parking Company of America)",
+   "number": "23638",
+   "url": "https://app.nutshell.com/lead/23638",
+   "owner": "Steven Dietz",
+   "pipeline": "Default Pipeline",
+   "stage": "Quote",
+   "days": 126,
+   "never": false,
+   "value": 6000000.0
   },
   {
    "name": "Grain Market",
@@ -1245,28 +1278,6 @@
    "days": 126,
    "never": false,
    "value": 5000.0
-  },
-  {
-   "name": "The Cleaning Authority",
-   "number": "33739",
-   "url": "https://app.nutshell.com/lead/33739",
-   "owner": "Steven Dietz",
-   "pipeline": "Default Pipeline",
-   "stage": "Lead",
-   "days": 126,
-   "never": false,
-   "value": 0.0
-  },
-  {
-   "name": "Columbia Bank",
-   "number": "33883",
-   "url": "https://app.nutshell.com/lead/33883",
-   "owner": "Steven Dietz",
-   "pipeline": "Default Pipeline",
-   "stage": "Lead",
-   "days": 126,
-   "never": false,
-   "value": 0.0
   },
   {
    "name": "Maple Lawn Family Dentistry",
@@ -1313,20 +1324,20 @@
    "value": 0.0
   },
   {
-   "name": "PCAM, LLC (Parking Company of America)",
-   "number": "23638",
-   "url": "https://app.nutshell.com/lead/23638",
-   "owner": "Steven Dietz",
-   "pipeline": "Default Pipeline",
-   "stage": "Quote",
-   "days": 125,
-   "never": false,
-   "value": 6000000.0
-  },
-  {
    "name": "Mena K",
    "number": "34907",
    "url": "https://app.nutshell.com/lead/34907",
+   "owner": "Hunter Howard",
+   "pipeline": "Default Pipeline",
+   "stage": "Lead",
+   "days": 126,
+   "never": false,
+   "value": 0.0
+  },
+  {
+   "name": "Jeffrey Means",
+   "number": "34923",
+   "url": "https://app.nutshell.com/lead/34923",
    "owner": "Hunter Howard",
    "pipeline": "Default Pipeline",
    "stage": "Lead",
@@ -1335,9 +1346,20 @@
    "value": 0.0
   },
   {
-   "name": "Jeffrey Means",
-   "number": "34923",
-   "url": "https://app.nutshell.com/lead/34923",
+   "name": "The Mirasol Apartment",
+   "number": "34940",
+   "url": "https://app.nutshell.com/lead/34940",
+   "owner": "Hunter Howard",
+   "pipeline": "Default Pipeline",
+   "stage": "Virtual Meeting Booked",
+   "days": 125,
+   "never": false,
+   "value": 0.0
+  },
+  {
+   "name": "Sarker ROPERTIES/  TMP Realty",
+   "number": "34943",
+   "url": "https://app.nutshell.com/lead/34943",
    "owner": "Hunter Howard",
    "pipeline": "Default Pipeline",
    "stage": "Lead",
@@ -1372,28 +1394,6 @@
    "number": "33350",
    "url": "https://app.nutshell.com/lead/33350",
    "owner": "Steven Dietz",
-   "pipeline": "Default Pipeline",
-   "stage": "Lead",
-   "days": 124,
-   "never": false,
-   "value": 0.0
-  },
-  {
-   "name": "The Mirasol Apartment",
-   "number": "34940",
-   "url": "https://app.nutshell.com/lead/34940",
-   "owner": "Hunter Howard",
-   "pipeline": "Default Pipeline",
-   "stage": "Virtual Meeting Booked",
-   "days": 124,
-   "never": false,
-   "value": 0.0
-  },
-  {
-   "name": "Sarker ROPERTIES/  TMP Realty",
-   "number": "34943",
-   "url": "https://app.nutshell.com/lead/34943",
-   "owner": "Hunter Howard",
    "pipeline": "Default Pipeline",
    "stage": "Lead",
    "days": 124,
@@ -1440,7 +1440,7 @@
    "owner": "Hunter Howard",
    "pipeline": "Default Pipeline",
    "stage": "Lead",
-   "days": 122,
+   "days": 123,
    "never": false,
    "value": 0.0
   },
@@ -1484,7 +1484,7 @@
    "owner": "Hunter Howard",
    "pipeline": "Default Pipeline",
    "stage": "Lead",
-   "days": 118,
+   "days": 119,
    "never": false,
    "value": 0.0
   },
@@ -1495,7 +1495,7 @@
    "owner": "Hunter Howard",
    "pipeline": "Default Pipeline",
    "stage": "Lead",
-   "days": 118,
+   "days": 119,
    "never": false,
    "value": 0.0
   },
@@ -1517,7 +1517,7 @@
    "owner": "Hunter Howard",
    "pipeline": "Default Pipeline",
    "stage": "Lead",
-   "days": 116,
+   "days": 117,
    "never": false,
    "value": 0.0
   },
@@ -1525,6 +1525,17 @@
    "name": "Signal & Slate LLC",
    "number": "35182",
    "url": "https://app.nutshell.com/lead/35182",
+   "owner": "Hunter Howard",
+   "pipeline": "Default Pipeline",
+   "stage": "Lead",
+   "days": 117,
+   "never": false,
+   "value": 0.0
+  },
+  {
+   "name": "Caliber Claim Adjusters LLC",
+   "number": "35218",
+   "url": "https://app.nutshell.com/lead/35218",
    "owner": "Hunter Howard",
    "pipeline": "Default Pipeline",
    "stage": "Lead",
@@ -1536,17 +1547,6 @@
    "name": "Foresight Food",
    "number": "34975",
    "url": "https://app.nutshell.com/lead/34975",
-   "owner": "Hunter Howard",
-   "pipeline": "Default Pipeline",
-   "stage": "Lead",
-   "days": 115,
-   "never": false,
-   "value": 0.0
-  },
-  {
-   "name": "Caliber Claim Adjusters LLC",
-   "number": "35218",
-   "url": "https://app.nutshell.com/lead/35218",
    "owner": "Hunter Howard",
    "pipeline": "Default Pipeline",
    "stage": "Lead",
@@ -1572,6 +1572,17 @@
    "owner": "Steven Dietz",
    "pipeline": "Default Pipeline",
    "stage": "Lead",
+   "days": 110,
+   "never": false,
+   "value": 0.0
+  },
+  {
+   "name": "2330 Edenborn Ave 213",
+   "number": "35314",
+   "url": "https://app.nutshell.com/lead/35314",
+   "owner": "Hunter Howard",
+   "pipeline": "Default Pipeline",
+   "stage": "Lead",
    "days": 109,
    "never": false,
    "value": 0.0
@@ -1586,17 +1597,6 @@
    "days": 109,
    "never": true,
    "value": 12890.0
-  },
-  {
-   "name": "2330 Edenborn Ave 213",
-   "number": "35314",
-   "url": "https://app.nutshell.com/lead/35314",
-   "owner": "Hunter Howard",
-   "pipeline": "Default Pipeline",
-   "stage": "Lead",
-   "days": 108,
-   "never": false,
-   "value": 0.0
   },
   {
    "name": "EmpowRD Nutrition",
@@ -1627,7 +1627,7 @@
    "owner": "Hunter Howard",
    "pipeline": "Default Pipeline",
    "stage": "Lead",
-   "days": 107,
+   "days": 108,
    "never": false,
    "value": 0.0
   },
@@ -1649,7 +1649,7 @@
    "owner": "Hunter Howard",
    "pipeline": "Default Pipeline",
    "stage": "Lead",
-   "days": 101,
+   "days": 102,
    "never": false,
    "value": 0.0
   },
@@ -1660,7 +1660,7 @@
    "owner": "Hunter Howard",
    "pipeline": "Default Pipeline",
    "stage": "Lead",
-   "days": 101,
+   "days": 102,
    "never": false,
    "value": 0.0
   },
@@ -1687,21 +1687,21 @@
    "value": 0.0
   },
   {
-   "name": "Total Care Pharmacy",
-   "number": "35048",
-   "url": "https://app.nutshell.com/lead/35048",
-   "owner": "Steven Dietz",
-   "pipeline": "Default Pipeline",
-   "stage": "Lead",
-   "days": 97,
-   "never": false,
-   "value": 0.0
-  },
-  {
    "name": "The Four of Us, LLC",
    "number": "35494",
    "url": "https://app.nutshell.com/lead/35494",
    "owner": "Hunter Howard",
+   "pipeline": "Default Pipeline",
+   "stage": "Lead",
+   "days": 98,
+   "never": false,
+   "value": 0.0
+  },
+  {
+   "name": "Total Care Pharmacy",
+   "number": "35048",
+   "url": "https://app.nutshell.com/lead/35048",
+   "owner": "Steven Dietz",
    "pipeline": "Default Pipeline",
    "stage": "Lead",
    "days": 97,
@@ -1759,9 +1759,20 @@
    "owner": "Hunter Howard",
    "pipeline": "Default Pipeline",
    "stage": "Lead",
-   "days": 93,
+   "days": 94,
    "never": false,
    "value": 0.0
+  },
+  {
+   "name": "A1A Investigators Inc.",
+   "number": "35606",
+   "url": "https://app.nutshell.com/lead/35606",
+   "owner": "Hunter Howard",
+   "pipeline": "Default Pipeline",
+   "stage": "Lead",
+   "days": 94,
+   "never": false,
+   "value": 2400.0
   },
   {
    "name": "Gates of Heaven Jubilee Christian Academy",
@@ -1775,17 +1786,6 @@
    "value": 0.0
   },
   {
-   "name": "A1A Investigators Inc.",
-   "number": "35606",
-   "url": "https://app.nutshell.com/lead/35606",
-   "owner": "Hunter Howard",
-   "pipeline": "Default Pipeline",
-   "stage": "Lead",
-   "days": 93,
-   "never": false,
-   "value": 2400.0
-  },
-  {
    "name": "Sun Air Supply, Inc.",
    "number": "17344",
    "url": "https://app.nutshell.com/lead/17344",
@@ -1795,6 +1795,17 @@
    "days": 90,
    "never": false,
    "value": 22000.0
+  },
+  {
+   "name": "Poina Princes",
+   "number": "35676",
+   "url": "https://app.nutshell.com/lead/35676",
+   "owner": "Noah Smith",
+   "pipeline": "Default Pipeline",
+   "stage": "Lead",
+   "days": 90,
+   "never": true,
+   "value": 0.0
   },
   {
    "name": "KMP Artists",
@@ -1808,24 +1819,13 @@
    "value": 0.0
   },
   {
-   "name": "Poina Princes",
-   "number": "35676",
-   "url": "https://app.nutshell.com/lead/35676",
-   "owner": "Noah Smith",
-   "pipeline": "Default Pipeline",
-   "stage": "Lead",
-   "days": 89,
-   "never": true,
-   "value": 0.0
-  },
-  {
    "name": "Radar locating company (Amy / Vicki Malinoski) \u2014 inbound call 9/30 ($5.9K, 3 invoices)",
    "number": "35719",
    "url": "https://app.nutshell.com/lead/35719",
    "owner": "Raymond Davidson",
    "pipeline": "Default Pipeline",
    "stage": "Lead",
-   "days": 88,
+   "days": 89,
    "never": true,
    "value": 0.0
   },
@@ -1836,7 +1836,7 @@
    "owner": "Hunter Howard",
    "pipeline": "Default Pipeline",
    "stage": "Lead",
-   "days": 87,
+   "days": 88,
    "never": false,
    "value": 0.0
   },
@@ -1847,7 +1847,7 @@
    "owner": "Steven Dietz",
    "pipeline": "Default Pipeline",
    "stage": "Lead",
-   "days": 87,
+   "days": 88,
    "never": false,
    "value": 17981.33
   }
@@ -1855,25 +1855,25 @@
  "stale_scope": [
   "Default Pipeline"
  ],
- "stale_scope_total": 252,
+ "stale_scope_total": 258,
  "attribution_90d": {
   "(no source set)": {
-   "leads": 1192,
-   "won": 185,
-   "value": 32597476.92
+   "leads": 1170,
+   "won": 170,
+   "value": 32497276.92
   },
   "organic": {
-   "leads": 361,
-   "won": 52,
+   "leads": 359,
+   "won": 53,
    "value": 9803569.89
   },
   "google": {
-   "leads": 202,
-   "won": 44,
+   "leads": 200,
+   "won": 45,
    "value": 7731005.890000001
   },
   "chatgpt.com": {
-   "leads": 103,
+   "leads": 102,
    "won": 3,
    "value": 1044690.0
   },
@@ -1883,12 +1883,12 @@
    "value": 89000.0
   },
   "gmb": {
-   "leads": 29,
+   "leads": 27,
    "won": 4,
    "value": 131800.0
   },
   "bing": {
-   "leads": 26,
+   "leads": 27,
    "won": 3,
    "value": 45122.0
   },
@@ -2004,12 +2004,12 @@
   }
  },
  "source_coverage_90d": {
-  "leads": 1537,
-  "with_source": 345,
-  "pct": 22.4
+  "leads": 1513,
+  "with_source": 343,
+  "pct": 22.7
  },
  "new_leads_by_week": {
-  "2026-10-05": 126,
+  "2026-10-05": 112,
   "2026-10-12": 148,
   "2026-10-19": 173,
   "2026-10-26": 142,
@@ -2021,6 +2021,6 @@
   "2026-12-07": 78,
   "2026-12-14": 117,
   "2026-12-21": 64,
-  "2026-12-28": 1
+  "2026-12-28": 5
  }
 }
